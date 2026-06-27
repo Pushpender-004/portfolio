@@ -5,7 +5,7 @@ import ProjectCard from './ProjectCard'
 import { FaArrowRight } from 'react-icons/fa'
 const Projects = () => {
   return (
-   <motion.div
+   <div
    initial={{opacity:0, y:50}}
     whileInView={{opacity:1, y:0}}
     transition={{duration:1, ease: 'easeOut'}}
@@ -37,7 +37,7 @@ const Projects = () => {
             </div>
     </div>
 
-   </motion.div>
+   </div>
   )
 }
 

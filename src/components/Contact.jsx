@@ -23,19 +23,20 @@ const Contact = () => {
                         <form className='space-y-6'>
                             <div>
                                 <label htmlFor='name' className='block text-gray-300 mb-2'>Your Name</label>
-                                <input
+                                <input                                
                                 className='w-full bg-dark-300 border border-dark-400 rounded-lg px-4 py-3 outline-none' type='text'/>
                             </div>
 
                             <div>
                                 <label htmlFor='email' className='block text-gray-300 mb-2'>Email Address</label>
-                                <input
+                                <input                                                             
                                 className='w-full bg-dark-300 border border-dark-400 rounded-lg px-4 py-3 outline-none' type='email'/>
                             </div>
 
                             <div>
                                 <label htmlFor='message' className='block text-gray-300 mb-2'>Your Message</label>
                                 <textarea
+                               
                                 className='w-full h-40 bg-dark-300 border border-dark-400 rounded-lg px-4 py-3 outline-none' type='text'/>
                             </div>
                             <button type='submit' className='w-full px-6 py-3 bg-purple-100 rounded-lg font-medium hover:bg-purple-700 transition duration-300 cursor-pointer'>
