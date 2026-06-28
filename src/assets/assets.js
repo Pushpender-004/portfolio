@@ -82,7 +82,7 @@ export const projects = [
     tech: ["Reactjs", "Tailwind CSS", "Framer Motion", "Vite"],
     icons: [FaReact, FaCloud],
     demo: "#",
-    code: "#",
+    code: "https://github.com/Pushpender-004/portfolio.git",
   },
   {
     title: "Weather App",
